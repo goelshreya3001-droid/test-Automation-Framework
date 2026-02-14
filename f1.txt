@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 abcd demo content blah blah by raj 
+=======
+this is demo content wriiten in feature 2 branch by shreya
+>>>>>>> feature2
